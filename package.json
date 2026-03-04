@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "chai": "^1.9.2",
-    "grunt": "^0.4.5",
+    "grunt": "^1.6.1",
     "grunt-dry": "^0.3.0"
   },
   "files":[
